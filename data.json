@@ -1,6 +1,6 @@
 {
-  "today": "2026-11-27",
-  "generated_at": "2026-11-27 23:00",
+  "today": "2026-11-29",
+  "generated_at": "2026-11-29 13:22",
   "status": {
     "2026-11-26": {
       "type": "sick",
@@ -41,11 +41,11 @@
     },
     {
       "name": "实力举",
-      "current": "e1RM 67kg (59×4)",
+      "current": "e1RM 68kg (58×5)",
       "target": "70kg",
-      "pct": 95.5238095238095,
+      "pct": 96.66666666666669,
       "cls": "",
-      "note": "最近 11-21 59×4｜历史最佳 70kg"
+      "note": "最近 11-28 58×5｜历史最佳 70kg"
     },
     {
       "name": "引体向上",
@@ -78,27 +78,27 @@
       "items": [
         {
           "name": "胸",
-          "days": 4,
-          "last": "2026-11-23"
+          "days": 1,
+          "last": "2026-11-28"
         },
         {
           "name": "背",
-          "days": 2,
+          "days": 4,
           "last": "2026-11-25"
         },
         {
           "name": "肩",
-          "days": 6,
-          "last": "2026-11-21"
+          "days": 1,
+          "last": "2026-11-28"
         },
         {
           "name": "腿",
-          "days": 5,
+          "days": 7,
           "last": "2026-11-22"
         },
         {
           "name": "有氧",
-          "days": 8,
+          "days": 10,
           "last": "2026-11-19"
         }
       ]
@@ -108,17 +108,17 @@
       "items": [
         {
           "name": "卧推",
-          "days": 4,
+          "days": 6,
           "last": "2026-11-23"
         },
         {
           "name": "深蹲",
-          "days": 5,
+          "days": 7,
           "last": "2026-11-22"
         },
         {
           "name": "硬拉",
-          "days": 9,
+          "days": 11,
           "last": "2026-11-18"
         }
       ]
@@ -128,12 +128,12 @@
       "items": [
         {
           "name": "实力举",
-          "days": 6,
-          "last": "2026-11-21"
+          "days": 1,
+          "last": "2026-11-28"
         },
         {
           "name": "引体向上",
-          "days": 2,
+          "days": 4,
           "last": "2026-11-25"
         }
       ]
@@ -141,37 +141,52 @@
   ],
   "todaySummary": {
     "training": {
-      "label": "最近训练 11-25",
-      "date": "2026-11-25",
-      "sets": 16,
-      "volume": 5000.0,
-      "parts": "背",
+      "label": "最近训练 11-28",
+      "date": "2026-11-28",
+      "sets": 25,
+      "volume": 7611.0,
+      "parts": "肩 / 胸",
       "items": [
         {
-          "name": "引体向上",
-          "sets": "自重×15/11/11/8",
-          "volume": 0
+          "name": "实力举",
+          "sets": "55×5 + 58×5/5/5/4 + 55×4",
+          "volume": 1597
         },
         {
-          "name": "LAT PULL DOWN",
-          "sets": "35×10/10/10/10",
-          "volume": 1400
+          "name": "哑铃侧平举",
+          "sets": "17.5×12 + 15×12 + 12.5×12/12",
+          "volume": 690
         },
         {
-          "name": "M-TORTURE WIDE PULLDOWN REAR2",
-          "sets": "40×10/10/8/8",
-          "volume": 1440
+          "name": "面拉",
+          "sets": "23×12/12/12/12",
+          "volume": 1104
         },
         {
-          "name": "M-TORTURE HIGH ROW",
-          "sets": "80×6 + 60×12/8/8",
-          "volume": 2160
+          "name": "STANDING LATERAL RAISE",
+          "sets": "40×12/12 + 30×12",
+          "volume": 1320
+        },
+        {
+          "name": "PLATE LOADED SHOULDER",
+          "sets": "30×8",
+          "volume": 240
+        },
+        {
+          "name": "M-TORTURE SHOULDER PRESS",
+          "sets": "30×10/10/10",
+          "volume": 900
+        },
+        {
+          "name": "反向飞鸟",
+          "sets": "35×12 + 45×12 + 40×12/8",
+          "volume": 1760
         }
       ]
     },
     "diet": {
-      "kcal": 1460.0,
-      "protein": 55.0,
+      "kcal": 0.0,
+      "protein": 0.0,
       "line": 1800,
       "protein_target": 130
     },
@@ -183,20 +198,6 @@
     }
   },
   "series": [
-    {
-      "date": "2026-11-14",
-      "volume": 0,
-      "kcal": 1413,
-      "protein": 49,
-      "sleep": 1.0
-    },
-    {
-      "date": "2026-11-15",
-      "volume": 14395,
-      "kcal": 330,
-      "protein": 11,
-      "sleep": 8.82
-    },
     {
       "date": "2026-11-16",
       "volume": 7310,
@@ -280,9 +281,30 @@
       "kcal": 1460,
       "protein": 55,
       "sleep": 0
+    },
+    {
+      "date": "2026-11-28",
+      "volume": 7611,
+      "kcal": 590,
+      "protein": 48,
+      "sleep": 0
+    },
+    {
+      "date": "2026-11-29",
+      "volume": 0,
+      "kcal": 0,
+      "protein": 0,
+      "sleep": 0
     }
   ],
   "sessions": [
+    {
+      "date": "2026-11-28",
+      "parts": "肩 / 胸",
+      "sets": 25,
+      "volume": 7611,
+      "top": "反向飞鸟"
+    },
     {
       "date": "2026-11-25",
       "parts": "背",
@@ -317,16 +339,54 @@
       "sets": 4,
       "volume": 2000,
       "top": "ABDOMINAL CRUNCH"
-    },
-    {
-      "date": "2026-11-18",
-      "parts": "硬拉 / 背",
-      "sets": 11,
-      "volume": 3120,
-      "top": "M-TORTURE WIDE PULLDOWN REAR2"
     }
   ],
   "calendar": {
+    "2026-11-28": {
+      "parts": [
+        "肩",
+        "胸"
+      ],
+      "sets": 25,
+      "volume": 7611,
+      "items": [
+        {
+          "name": "实力举",
+          "sets": "55×5 + 58×5/5/5/4 + 55×4",
+          "volume": 1597
+        },
+        {
+          "name": "哑铃侧平举",
+          "sets": "17.5×12 + 15×12 + 12.5×12/12",
+          "volume": 690
+        },
+        {
+          "name": "面拉",
+          "sets": "23×12/12/12/12",
+          "volume": 1104
+        },
+        {
+          "name": "STANDING LATERAL RAISE",
+          "sets": "40×12/12 + 30×12",
+          "volume": 1320
+        },
+        {
+          "name": "PLATE LOADED SHOULDER",
+          "sets": "30×8",
+          "volume": 240
+        },
+        {
+          "name": "M-TORTURE SHOULDER PRESS",
+          "sets": "30×10/10/10",
+          "volume": 900
+        },
+        {
+          "name": "反向飞鸟",
+          "sets": "35×12 + 45×12 + 40×12/8",
+          "volume": 1760
+        }
+      ]
+    },
     "2026-11-25": {
       "parts": [
         "背"
