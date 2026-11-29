@@ -1,6 +1,6 @@
 {
   "today": "2026-11-29",
-  "generated_at": "2026-11-29 13:24",
+  "generated_at": "2026-11-29 23:00",
   "status": {
     "2026-11-26": {
       "type": "sick",
@@ -25,11 +25,11 @@
     },
     {
       "name": "深蹲",
-      "current": "e1RM 140kg (120×5)",
+      "current": "e1RM 146kg (125×5)",
       "target": "210kg",
-      "pct": 66.66666666666666,
+      "pct": 69.44444444444446,
       "cls": "",
-      "note": "最近 11-22｜历史最佳 140kg (11-22)"
+      "note": "最近 11-29｜历史最佳 146kg (11-29)"
     },
     {
       "name": "硬拉",
@@ -93,8 +93,8 @@
         },
         {
           "name": "腿",
-          "days": 7,
-          "last": "2026-11-22"
+          "days": 0,
+          "last": "2026-11-29"
         },
         {
           "name": "有氧",
@@ -113,8 +113,8 @@
         },
         {
           "name": "深蹲",
-          "days": 7,
-          "last": "2026-11-22"
+          "days": 0,
+          "last": "2026-11-29"
         },
         {
           "name": "硬拉",
@@ -141,53 +141,33 @@
   ],
   "todaySummary": {
     "training": {
-      "label": "最近训练 11-28",
-      "date": "2026-11-28",
-      "sets": 25,
-      "volume": 7611.0,
-      "parts": "肩 / 胸",
+      "label": "训练",
+      "date": "2026-11-29",
+      "sets": 14,
+      "volume": 10800.0,
+      "parts": "腿",
       "items": [
         {
-          "name": "实力举",
-          "sets": "55×5 + 58×5/5/5/4 + 55×4",
-          "volume": 1597
+          "name": "深蹲",
+          "sets": "125×5/3 + 120×5/3/3",
+          "volume": 2320
         },
         {
-          "name": "哑铃侧平举",
-          "sets": "17.5×12 + 15×12 + 12.5×12/12",
-          "volume": 690
+          "name": "HACK SQUAT",
+          "sets": "80×6 + 110×8/8 + 80×12/12",
+          "volume": 4160
         },
         {
-          "name": "面拉",
-          "sets": "23×12/12/12/12",
-          "volume": 1104
-        },
-        {
-          "name": "STANDING LATERAL RAISE",
-          "sets": "40×12/12 + 30×12",
-          "volume": 1320
-        },
-        {
-          "name": "PLATE LOADED SHOULDER",
-          "sets": "30×8",
-          "volume": 240
-        },
-        {
-          "name": "M-TORTURE SHOULDER PRESS",
-          "sets": "30×10/10/10",
-          "volume": 900
-        },
-        {
-          "name": "反向飞鸟",
-          "sets": "35×12 + 45×12 + 40×12/8",
-          "volume": 1760
+          "name": "GLUTE BELT SQUAT",
+          "sets": "60×12 + 100×12/12/12",
+          "volume": 4320
         }
       ]
     },
     "diet": {
-      "kcal": 0.0,
-      "protein": 0.0,
-      "line": 1800,
+      "kcal": 1670.0,
+      "protein": 73.0,
+      "line": 1900,
       "protein_target": 130
     },
     "health": {
@@ -291,13 +271,20 @@
     },
     {
       "date": "2026-11-29",
-      "volume": 0,
-      "kcal": 0,
-      "protein": 0,
+      "volume": 10800,
+      "kcal": 1670,
+      "protein": 73,
       "sleep": 0
     }
   ],
   "sessions": [
+    {
+      "date": "2026-11-29",
+      "parts": "腿",
+      "sets": 14,
+      "volume": 10800,
+      "top": "GLUTE BELT SQUAT"
+    },
     {
       "date": "2026-11-28",
       "parts": "肩 / 胸",
@@ -332,16 +319,33 @@
       "sets": 24,
       "volume": 6422,
       "top": "STANDING LATERAL RAISE"
-    },
-    {
-      "date": "2026-11-19",
-      "parts": "其他 / 有氧",
-      "sets": 4,
-      "volume": 2000,
-      "top": "ABDOMINAL CRUNCH"
     }
   ],
   "calendar": {
+    "2026-11-29": {
+      "parts": [
+        "腿"
+      ],
+      "sets": 14,
+      "volume": 10800,
+      "items": [
+        {
+          "name": "深蹲",
+          "sets": "125×5/3 + 120×5/3/3",
+          "volume": 2320
+        },
+        {
+          "name": "HACK SQUAT",
+          "sets": "80×6 + 110×8/8 + 80×12/12",
+          "volume": 4160
+        },
+        {
+          "name": "GLUTE BELT SQUAT",
+          "sets": "60×12 + 100×12/12/12",
+          "volume": 4320
+        }
+      ]
+    },
     "2026-11-28": {
       "parts": [
         "肩",
