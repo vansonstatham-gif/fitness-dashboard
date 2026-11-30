@@ -1,6 +1,6 @@
 {
-  "today": "2026-11-29",
-  "generated_at": "2026-11-29 23:00",
+  "today": "2026-11-30",
+  "generated_at": "2026-11-30 23:00",
   "status": {
     "2026-11-26": {
       "type": "sick",
@@ -21,7 +21,7 @@
       "target": "140kg",
       "pct": 79.16666666666667,
       "cls": "",
-      "note": "最近 11-23 95×5｜历史最佳 117kg"
+      "note": "最近 11-30 95×5｜历史最佳 117kg"
     },
     {
       "name": "深蹲",
@@ -78,27 +78,27 @@
       "items": [
         {
           "name": "胸",
-          "days": 1,
-          "last": "2026-11-28"
+          "days": 0,
+          "last": "2026-11-30"
         },
         {
           "name": "背",
-          "days": 4,
+          "days": 5,
           "last": "2026-11-25"
         },
         {
           "name": "肩",
-          "days": 1,
+          "days": 2,
           "last": "2026-11-28"
         },
         {
           "name": "腿",
-          "days": 0,
+          "days": 1,
           "last": "2026-11-29"
         },
         {
           "name": "有氧",
-          "days": 10,
+          "days": 11,
           "last": "2026-11-19"
         }
       ]
@@ -108,17 +108,17 @@
       "items": [
         {
           "name": "卧推",
-          "days": 6,
-          "last": "2026-11-23"
+          "days": 0,
+          "last": "2026-11-30"
         },
         {
           "name": "深蹲",
-          "days": 0,
+          "days": 1,
           "last": "2026-11-29"
         },
         {
           "name": "硬拉",
-          "days": 11,
+          "days": 12,
           "last": "2026-11-18"
         }
       ]
@@ -128,12 +128,12 @@
       "items": [
         {
           "name": "实力举",
-          "days": 1,
+          "days": 2,
           "last": "2026-11-28"
         },
         {
           "name": "引体向上",
-          "days": 4,
+          "days": 5,
           "last": "2026-11-25"
         }
       ]
@@ -142,31 +142,36 @@
   "todaySummary": {
     "training": {
       "label": "训练",
-      "date": "2026-11-29",
-      "sets": 14,
-      "volume": 10800.0,
-      "parts": "腿",
+      "date": "2026-11-30",
+      "sets": 17,
+      "volume": 9645.0,
+      "parts": "胸",
       "items": [
         {
-          "name": "深蹲",
-          "sets": "125×5/3 + 120×5/3/3",
-          "volume": 2320
+          "name": "卧推",
+          "sets": "95×5/5/5/3 + 90×5",
+          "volume": 2160
         },
         {
-          "name": "HACK SQUAT",
-          "sets": "80×6 + 110×8/8 + 80×12/12",
-          "volume": 4160
+          "name": "PLATE LOADED CHEST",
+          "sets": "40×12/12/12/12",
+          "volume": 1920
         },
         {
-          "name": "GLUTE BELT SQUAT",
-          "sets": "60×12 + 100×12/12/12",
-          "volume": 4320
+          "name": "STANDING MULTI FLIGHT",
+          "sets": "75×15/12/15/12",
+          "volume": 4050
+        },
+        {
+          "name": "PLATE LOADED INCLINE",
+          "sets": "60×8 + 45×8/8/7",
+          "volume": 1515
         }
       ]
     },
     "diet": {
-      "kcal": 1670.0,
-      "protein": 73.0,
+      "kcal": 1887.0,
+      "protein": 105.0,
       "line": 1900,
       "protein_target": 130
     },
@@ -178,13 +183,6 @@
     }
   },
   "series": [
-    {
-      "date": "2026-11-16",
-      "volume": 7310,
-      "kcal": 624,
-      "protein": 36,
-      "sleep": 4.29
-    },
     {
       "date": "2026-11-17",
       "volume": 0,
@@ -275,9 +273,23 @@
       "kcal": 1670,
       "protein": 73,
       "sleep": 0
+    },
+    {
+      "date": "2026-11-30",
+      "volume": 9645,
+      "kcal": 1887,
+      "protein": 105,
+      "sleep": 0
     }
   ],
   "sessions": [
+    {
+      "date": "2026-11-30",
+      "parts": "胸",
+      "sets": 17,
+      "volume": 9645,
+      "top": "STANDING MULTI FLIGHT"
+    },
     {
       "date": "2026-11-29",
       "parts": "腿",
@@ -312,16 +324,38 @@
       "sets": 11,
       "volume": 11808,
       "top": "PLATE LOADED LEG PRESS"
-    },
-    {
-      "date": "2026-11-21",
-      "parts": "其他 / 肩",
-      "sets": 24,
-      "volume": 6422,
-      "top": "STANDING LATERAL RAISE"
     }
   ],
   "calendar": {
+    "2026-11-30": {
+      "parts": [
+        "胸"
+      ],
+      "sets": 17,
+      "volume": 9645,
+      "items": [
+        {
+          "name": "卧推",
+          "sets": "95×5/5/5/3 + 90×5",
+          "volume": 2160
+        },
+        {
+          "name": "PLATE LOADED CHEST",
+          "sets": "40×12/12/12/12",
+          "volume": 1920
+        },
+        {
+          "name": "STANDING MULTI FLIGHT",
+          "sets": "75×15/12/15/12",
+          "volume": 4050
+        },
+        {
+          "name": "PLATE LOADED INCLINE",
+          "sets": "60×8 + 45×8/8/7",
+          "volume": 1515
+        }
+      ]
+    },
     "2026-11-29": {
       "parts": [
         "腿"
