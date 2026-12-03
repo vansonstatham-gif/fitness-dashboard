@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-02",
-  "generated_at": "2026-12-02 23:00",
+  "today": "2026-12-03",
+  "generated_at": "2026-12-03 23:00",
   "status": {
     "2026-11-26": {
       "type": "sick",
@@ -78,27 +78,27 @@
       "items": [
         {
           "name": "胸",
-          "days": 2,
+          "days": 3,
           "last": "2026-11-30"
         },
         {
           "name": "背",
-          "days": 0,
+          "days": 1,
           "last": "2026-12-02"
         },
         {
           "name": "肩",
-          "days": 4,
+          "days": 5,
           "last": "2026-11-28"
         },
         {
           "name": "腿",
-          "days": 3,
+          "days": 4,
           "last": "2026-11-29"
         },
         {
           "name": "有氧",
-          "days": 13,
+          "days": 14,
           "last": "2026-11-19"
         }
       ]
@@ -108,17 +108,17 @@
       "items": [
         {
           "name": "卧推",
-          "days": 2,
+          "days": 3,
           "last": "2026-11-30"
         },
         {
           "name": "深蹲",
-          "days": 3,
+          "days": 4,
           "last": "2026-11-29"
         },
         {
           "name": "硬拉",
-          "days": 14,
+          "days": 15,
           "last": "2026-11-18"
         }
       ]
@@ -128,12 +128,12 @@
       "items": [
         {
           "name": "实力举",
-          "days": 4,
+          "days": 5,
           "last": "2026-11-28"
         },
         {
           "name": "引体向上",
-          "days": 0,
+          "days": 1,
           "last": "2026-12-02"
         }
       ]
@@ -141,7 +141,7 @@
   ],
   "todaySummary": {
     "training": {
-      "label": "训练",
+      "label": "最近训练 12-02",
       "date": "2026-12-02",
       "sets": 24,
       "volume": 5598.0,
@@ -180,9 +180,9 @@
       ]
     },
     "diet": {
-      "kcal": 1168.0,
-      "protein": 96.0,
-      "line": 1900,
+      "kcal": 700.0,
+      "protein": 24.0,
+      "line": 1800,
       "protein_target": 130
     },
     "health": {
@@ -193,13 +193,6 @@
     }
   },
   "series": [
-    {
-      "date": "2026-11-19",
-      "volume": 2000,
-      "kcal": 670,
-      "protein": 42,
-      "sleep": 6.12
-    },
     {
       "date": "2026-11-20",
       "volume": 0,
@@ -289,6 +282,13 @@
       "volume": 5598,
       "kcal": 1168,
       "protein": 96,
+      "sleep": 0
+    },
+    {
+      "date": "2026-12-03",
+      "volume": 0,
+      "kcal": 700,
+      "protein": 24,
       "sleep": 0
     }
   ],
@@ -3711,46 +3711,6 @@
           "name": "面拉",
           "sets": "40×12/12/12/12",
           "volume": 1920
-        }
-      ]
-    },
-    "2026-05-06": {
-      "parts": [
-        "胸",
-        "有氧"
-      ],
-      "sets": 15,
-      "volume": 4760,
-      "items": [
-        {
-          "name": "卧推",
-          "sets": "90×8/8/4",
-          "volume": 1800
-        },
-        {
-          "name": "CHEST PRESS",
-          "sets": "35×12/6 + 30×8 + 27.5×8 + …",
-          "volume": 1250
-        },
-        {
-          "name": "ISO-LATERAL SUPER INCLINE PRESS",
-          "sets": "25×7 + 20×8",
-          "volume": 335
-        },
-        {
-          "name": "ISO_Lateral Wide chest",
-          "sets": "25×7",
-          "volume": 175
-        },
-        {
-          "name": "龙门架夹胸",
-          "sets": "25×12/12/12/12",
-          "volume": 1200
-        },
-        {
-          "name": "爬楼机",
-          "sets": "自重×0",
-          "volume": 0
         }
       ]
     }
