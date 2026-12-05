@@ -243,7 +243,7 @@ tt.innerHTML = t.training.items.length
   ? `<table><thead><tr><th>动作</th><th class="num">重量×次数</th><th class="num">容量</th></tr></thead><tbody>
      ${t.training.items.map(i=>`<tr><td>${esc(i.name)}</td><td class="num">${i.sets}</td><td class="num">${KG(i.volume)}</td></tr>`).join("")}
      </tbody></table>`
-  : `<div class="empty">今天还没有训练记录。</div>`;
+  : `<div class="empty">${t.training.sets ? "这次训练没有主项记录（只有辅助 / 有氧）。" : "今天还没有训练记录。"}</div>`;
 
 // gaps
 const gapsEl = document.getElementById("gaps");

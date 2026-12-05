@@ -98,6 +98,16 @@ def part_of(name):
     return "其他"
 
 
+# 主项 = 每次训练开场的大项，精确匹配（避免 HACK SQUAT / 窄距卧推 等变式误判）
+MAIN_LIFTS = {"深蹲", "卧推", "硬拉", "实力举", "引体向上",
+              "SQUAT", "BENCH", "BENCH PRESS", "DEADLIFT", "DEAD LIFT",
+              "OHP", "OVERHEAD PRESS", "STRICT PRESS", "PULL-UP", "PULLUP", "PULL UP"}
+
+
+def is_main(name):
+    return (name or "").strip().upper() in MAIN_LIFTS
+
+
 def main():
     today = date.today()
     tr_rows = fetch(*TRAIN)
@@ -322,7 +332,7 @@ def main():
         rows.sort(key=lambda z: z[0])
         return [r[1] for r in rows]
 
-    items = lift_list(td_tr)
+    items = [i for i in lift_list(td_tr) if is_main(i["name"])]
 
     trained_today = by_date.get(td, {}).get("sets", 0) > 0
     today_summary = {
@@ -371,14 +381,24 @@ def main():
         }
 
     # ---------- recent sessions ----------
+    def main_summary(item):
+        """主项 = 该次训练的主项动作（按首次做的时间排序），辅助项不显示。"""
+        found = []
+        for n, p in item["items"].items():
+            if not is_main(n):
+                continue
+            p = sorted(p, key=lambda z: z[0] or "9999")
+            best = max(p, key=lambda z: (z[1] * (1 + z[2] / 30)) if z[1] else z[2] * 10)
+            found.append((p[0][0] or "9999", n, best))
+        found.sort(key=lambda z: z[0])
+        return " + ".join(f"{n} {set_label(b[1], b[2])}" for _, n, b in found) or "—"
+
     sessions = []
     for d in sorted(by_date, reverse=True)[:6]:
         item = by_date[d]
-        top = (max(item["items"].items(),
-                   key=lambda kv: sum(w * r for _, w, r in kv[1]))[0]
-               if item["items"] else "—")
         sessions.append({"date": d, "parts": " / ".join(sorted(item["parts"])),
-                         "sets": item["sets"], "volume": round(item["volume"]), "top": top})
+                         "sets": item["sets"], "volume": round(item["volume"]),
+                         "top": main_summary(item)})
 
     status = {}
     status_path = os.path.join(HERE, "status.json")
