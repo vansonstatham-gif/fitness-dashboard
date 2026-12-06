@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-05",
-  "generated_at": "2026-12-05 23:00",
+  "today": "2026-12-06",
+  "generated_at": "2026-12-06 22:22",
   "status": {
     "2026-11-26": {
       "type": "sick",
@@ -25,11 +25,11 @@
     },
     {
       "name": "深蹲",
-      "current": "e1RM 146kg (125×5)",
+      "current": "e1RM 140kg (120×5)",
       "target": "210kg",
-      "pct": 69.44444444444446,
+      "pct": 66.66666666666666,
       "cls": "",
-      "note": "最近 11-29｜历史最佳 146kg (11-29)"
+      "note": "最近 12-06 120×5｜历史最佳 146kg"
     },
     {
       "name": "硬拉",
@@ -78,27 +78,27 @@
       "items": [
         {
           "name": "胸",
-          "days": 5,
+          "days": 6,
           "last": "2026-11-30"
         },
         {
           "name": "背",
-          "days": 3,
+          "days": 4,
           "last": "2026-12-02"
         },
         {
           "name": "肩",
-          "days": 7,
+          "days": 8,
           "last": "2026-11-28"
         },
         {
           "name": "腿",
-          "days": 6,
-          "last": "2026-11-29"
+          "days": 0,
+          "last": "2026-12-06"
         },
         {
           "name": "有氧",
-          "days": 16,
+          "days": 17,
           "last": "2026-11-19"
         }
       ]
@@ -108,17 +108,17 @@
       "items": [
         {
           "name": "卧推",
-          "days": 5,
+          "days": 6,
           "last": "2026-11-30"
         },
         {
           "name": "深蹲",
-          "days": 6,
-          "last": "2026-11-29"
+          "days": 0,
+          "last": "2026-12-06"
         },
         {
           "name": "硬拉",
-          "days": 17,
+          "days": 18,
           "last": "2026-11-18"
         }
       ]
@@ -128,12 +128,12 @@
       "items": [
         {
           "name": "实力举",
-          "days": 7,
+          "days": 8,
           "last": "2026-11-28"
         },
         {
           "name": "引体向上",
-          "days": 3,
+          "days": 4,
           "last": "2026-12-02"
         }
       ]
@@ -141,40 +141,33 @@
   ],
   "todaySummary": {
     "training": {
-      "label": "最近训练 12-02",
-      "date": "2026-12-02",
-      "sets": 24,
-      "volume": 5598.0,
-      "parts": "背 / 其他",
+      "label": "训练",
+      "date": "2026-12-06",
+      "sets": 10,
+      "volume": 5530.0,
+      "parts": "腿",
       "items": [
         {
-          "name": "引体向上",
-          "sets": "自重×15/11/8",
-          "volume": 0
+          "name": "深蹲",
+          "sets": "120×5/5/5 + 130×1 + 120×4/5",
+          "volume": 3010
         }
       ]
     },
     "diet": {
-      "kcal": 1500.0,
-      "protein": 65.0,
-      "line": 1800,
+      "kcal": 1943.0,
+      "protein": 89.0,
+      "line": 1900,
       "protein_target": 130
     },
     "health": {
-      "sleep": null,
-      "steps": 421.0,
-      "active": 57.0,
-      "date": "2026-11-23"
+      "sleep": 8.14,
+      "steps": 7072.0,
+      "active": 840.0,
+      "date": "2026-12-06"
     }
   },
   "series": [
-    {
-      "date": "2026-11-22",
-      "volume": 11808,
-      "kcal": 1495,
-      "protein": 109,
-      "sleep": 0
-    },
     {
       "date": "2026-11-23",
       "volume": 6555,
@@ -187,7 +180,7 @@
       "volume": 0,
       "kcal": 2845,
       "protein": 112,
-      "sleep": 0
+      "sleep": 5.79
     },
     {
       "date": "2026-11-25",
@@ -208,7 +201,7 @@
       "volume": 0,
       "kcal": 1460,
       "protein": 55,
-      "sleep": 0
+      "sleep": 5.58
     },
     {
       "date": "2026-11-28",
@@ -222,28 +215,28 @@
       "volume": 10800,
       "kcal": 1670,
       "protein": 73,
-      "sleep": 0
+      "sleep": 5.86
     },
     {
       "date": "2026-11-30",
       "volume": 9645,
       "kcal": 1887,
       "protein": 105,
-      "sleep": 0
+      "sleep": 7.19
     },
     {
       "date": "2026-12-01",
       "volume": 0,
       "kcal": 1720,
       "protein": 83,
-      "sleep": 0
+      "sleep": 4.28
     },
     {
       "date": "2026-12-02",
       "volume": 5598,
       "kcal": 1168,
       "protein": 96,
-      "sleep": 0
+      "sleep": 5.64
     },
     {
       "date": "2026-12-03",
@@ -264,10 +257,24 @@
       "volume": 0,
       "kcal": 1500,
       "protein": 65,
-      "sleep": 0
+      "sleep": 6.04
+    },
+    {
+      "date": "2026-12-06",
+      "volume": 5530,
+      "kcal": 1943,
+      "protein": 89,
+      "sleep": 8.14
     }
   ],
   "sessions": [
+    {
+      "date": "2026-12-06",
+      "parts": "腿",
+      "sets": 10,
+      "volume": 5530,
+      "top": "深蹲 120×5"
+    },
     {
       "date": "2026-12-02",
       "parts": "其他 / 背",
@@ -302,16 +309,28 @@
       "sets": 16,
       "volume": 5000,
       "top": "引体向上 自重×15"
-    },
-    {
-      "date": "2026-11-23",
-      "parts": "胸",
-      "sets": 14,
-      "volume": 6555,
-      "top": "卧推 95×5"
     }
   ],
   "calendar": {
+    "2026-12-06": {
+      "parts": [
+        "腿"
+      ],
+      "sets": 10,
+      "volume": 5530,
+      "items": [
+        {
+          "name": "深蹲",
+          "sets": "120×5/5/5 + 130×1 + 120×4/5",
+          "volume": 3010
+        },
+        {
+          "name": "PENDULUM SQUAT PRO",
+          "sets": "55×12/12/12 + 45×12",
+          "volume": 2520
+        }
+      ]
+    },
     "2026-12-02": {
       "parts": [
         "背",
@@ -3664,39 +3683,15 @@
           "volume": 280
         }
       ]
-    },
-    "2026-05-09": {
-      "parts": [
-        "肩"
-      ],
-      "sets": 15,
-      "volume": 4130,
-      "items": [
-        {
-          "name": "实力举",
-          "sets": "55×5/5 + 50×6/6/6",
-          "volume": 1450
-        },
-        {
-          "name": "哑铃侧平举",
-          "sets": "12.5×12 + 10×14 + 7.5×16 + …",
-          "volume": 760
-        },
-        {
-          "name": "面拉",
-          "sets": "40×12/12/12/12",
-          "volume": 1920
-        }
-      ]
     }
   },
-  "lastHealthDate": "2026-11-23",
+  "lastHealthDate": "2026-12-06",
   "rings": {
-    "active": 58.0,
+    "active": 841.0,
     "active_goal": 370.0,
-    "move": 0.0,
+    "move": 70.0,
     "move_goal": 45.0,
-    "stand": 3.0,
+    "stand": 11.0,
     "stand_goal": 6.0
   }
 }
