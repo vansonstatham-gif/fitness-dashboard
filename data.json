@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-10",
-  "generated_at": "2026-12-10 23:00",
+  "today": "2026-12-11",
+  "generated_at": "2026-12-11 23:00",
   "status": {
     "2026-11-26": {
       "type": "sick",
@@ -78,27 +78,27 @@
       "items": [
         {
           "name": "胸",
-          "days": 2,
+          "days": 3,
           "last": "2026-12-08"
         },
         {
           "name": "背",
-          "days": 0,
+          "days": 1,
           "last": "2026-12-10"
         },
         {
           "name": "肩",
-          "days": 12,
+          "days": 13,
           "last": "2026-11-28"
         },
         {
           "name": "腿",
-          "days": 4,
+          "days": 5,
           "last": "2026-12-06"
         },
         {
           "name": "有氧",
-          "days": 21,
+          "days": 22,
           "last": "2026-11-19"
         }
       ]
@@ -108,17 +108,17 @@
       "items": [
         {
           "name": "卧推",
-          "days": 2,
+          "days": 3,
           "last": "2026-12-08"
         },
         {
           "name": "深蹲",
-          "days": 4,
+          "days": 5,
           "last": "2026-12-06"
         },
         {
           "name": "硬拉",
-          "days": 22,
+          "days": 23,
           "last": "2026-11-18"
         }
       ]
@@ -128,12 +128,12 @@
       "items": [
         {
           "name": "实力举",
-          "days": 12,
+          "days": 13,
           "last": "2026-11-28"
         },
         {
           "name": "引体向上",
-          "days": 0,
+          "days": 1,
           "last": "2026-12-10"
         }
       ]
@@ -141,7 +141,7 @@
   ],
   "todaySummary": {
     "training": {
-      "label": "训练",
+      "label": "最近训练 12-10",
       "date": "2026-12-10",
       "sets": 17,
       "volume": 4182.5,
@@ -155,9 +155,9 @@
       ]
     },
     "diet": {
-      "kcal": 520.0,
-      "protein": 27.0,
-      "line": 1900,
+      "kcal": 700.0,
+      "protein": 25.0,
+      "line": 1800,
       "protein_target": 130
     },
     "health": {
@@ -168,13 +168,6 @@
     }
   },
   "series": [
-    {
-      "date": "2026-11-27",
-      "volume": 0,
-      "kcal": 1460,
-      "protein": 55,
-      "sleep": 5.58
-    },
     {
       "date": "2026-11-28",
       "volume": 7611,
@@ -264,6 +257,13 @@
       "volume": 4182,
       "kcal": 520,
       "protein": 27,
+      "sleep": 0
+    },
+    {
+      "date": "2026-12-11",
+      "volume": 0,
+      "kcal": 700,
+      "protein": 25,
       "sleep": 0
     }
   ],
